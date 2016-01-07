@@ -1,6 +1,4 @@
-Each subapp manage its modules and plays the role of mediator for those modules
-Each subapp communicates with the application through the application channel
-Each subapp communicates with its modules through it’s own subapp channel
+Each subapp manage its modules and plays the role of mediator for those modules, it communicates with the application through the application channel and with its modules through it’s own subapp channel.
 
 ## Description 
 
