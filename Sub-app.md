@@ -1,6 +1,6 @@
-Each subapp manage its modules and plays the role of mediator for those modules, it communicates with the application through the application channel and with its modules through it’s own subapp channel.
-
 ## Description 
+
+Each subapp manage its modules and plays the role of mediator for those modules, it communicates with the application through the application channel and with its modules through it’s own subapp channel. It has its own router which will help to navigate between pages.
 
 The entry point of the subapp is index.js (sandbox). 
 The subapp is build using pages which most of the time is linked to a screen of the app.
@@ -68,8 +68,3 @@ All the templates needed for the layouts.
 
 ### Views
 Most of the time it will be a layout-view to be able to structure the subapp or the pages.
-
-
-
-
-
