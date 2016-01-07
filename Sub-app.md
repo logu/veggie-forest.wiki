@@ -1,4 +1,3 @@
-This "_sub-apps" folder is designated for loading the subapps of the application.
 Each subapp manage its modules and plays the role of mediator for those modules
 Each subapp communicates with the application through the application channel
 Each subapp communicates with its modules through it’s own subapp channel
@@ -11,19 +10,19 @@ The navigation between pages of the subapp is insured by attached router.
 
 ## File structure
 
-An example `dashboard` subapp :
+An example `subapp` subapp :
 
 ```
-└── dashboard
+└── subapp
     ├── pages
-    | └── dashboard-home.js
+    | └── subapp-home.js
     ├── sass
-    | └── dashboard.scss
+    | └── subapp.scss
     ├── templates
-    | └── dashboard-layout.hbs
-    | └── dashboard-home-layout.hbs
+    | └── subapp-layout.hbs
+    | └── subapp-home-layout.hbs
     ├── views
-    | └── dashboard-layout-view.js
+    | └── subapp-layout-view.js
     ├── index.js
     └── router.js
 ```
